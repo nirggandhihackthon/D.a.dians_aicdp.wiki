@@ -1,2 +1,3 @@
 * Many farmers who are illiterate and is not able to identify that if anything is wrong with their crop. As a result they face huge losses in their harvest.
 * Even if they call someone for help that might take some time and during that a lot of their crops might get infected and destroyed.
+* Here our role is not just to provide help to them but also as soon as possible. Our aim is to help them out with such problems and guide them according to the experts in that domain.
